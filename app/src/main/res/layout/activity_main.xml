@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Панель уведомлений"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/additionText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дополнительная информация"
+        android:textSize="14sp"
+        android:textColor="#455A64"
+        android:layout_below="@id/titleText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        />
+    
+    <View
+        android:layout_width="150dp"
+        android:layout_height="10dp"
+        android:background="#757575"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/additionText"
+        android:layout_marginTop="20dp"
+        />
+
+    <Button
+        android:id="@+id/redButton"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="Красный"
+        android:textSize="14sp"
+        android:backgroundTint="#F44336"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginLeft="16dp"/>
+
+    <Button
+        android:id="@+id/blueButton"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="Синий"
+        android:textSize="14sp"
+        android:backgroundTint="#2196F3"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginRight="16dp"/>
+
+    <Button
+        android:id="@+id/orangeButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:text="Оранжевый"
+        android:textSize="14sp"
+        android:backgroundTint="#FF9800"
+        android:layout_above="@id/redButton"
+        android:layout_alignParentLeft="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginLeft="16dp"/>
+
+    <Button
+        android:id="@+id/violetButton"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_above="@id/blueButton"
+        android:backgroundTint="#9C27B0"
+        android:text="Фиолетовый"
+        android:textSize="14sp"
+        android:layout_alignParentRight="true"
+        android:layout_marginBottom="16dp"
+        android:layout_marginRight="16dp"
+        />
+
+    <Button
+        android:id="@+id/yellowButton"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:text="Центр"
+        android:textSize="16sp"
+        android:backgroundTint="#FFC107"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+        />
+
+    <Button
+        android:id="@+id/greenButton"
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"
+        android:text="Скрыть/Показать"
+        android:textSize="14sp"
+        android:backgroundTint="#4CAF50"
+        android:layout_below="@id/yellowButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+
+    <View
+        android:id="@+id/statusIndicator"
+        android:layout_width="200dp"
+        android:layout_height="20dp"
+        android:background="#9E9E9E"
+        android:layout_above="@id/greenButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Статус: Выкл"
+        android:textSize="16sp"
+        android:layout_toLeftOf="@id/greenButton"
+        android:layout_alignTop="@id/greenButton"
+        android:layout_alignBottom="@id/greenButton"
+        android:layout_marginRight="20dp"
+        android:gravity="center_vertical"/>
+
+    <TextView
+        android:id="@+id/messageText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Нажмите любую кнопку"
+        android:textSize="18sp"
+        android:textColor="#666666"
+        android:layout_below="@id/greenButton"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+</RelativeLayout>
